@@ -9,3 +9,7 @@
 <h2>Technologies used: </h2> JavaScript, HTML, CSS
 
 <h3>Next Steps: </h3>None, at this time.
+
+## Screenshots
+
+![Mancala](screenshots/mancala.png)
