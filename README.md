@@ -1,14 +1,47 @@
-<h1>Game Title: Mancala<h1> 
+# Mancala
 
-<h2>Getting Started:</h2> Use this link to begin! https://jonahmallard.github.io/Mancala/
+A two-player Mancala game in plain JavaScript, HTML, and CSS.
 
-<h2>How to play: </h2> When it is your turn, click a pocket to "grab" each stone in that pocket and then place one into each pocket around the board counterclock-wise. There are two larger pockets called "Mancalas" on either side of the game board, these are used to store each player's points. Place one stone in the pocket to your right, every time you are placing stones around the board. You will skip the other player's Mancala anytime you make your way around to that side of the board. The game ends when one of the player's has no more stones on their side of the board. The player with the most stones in their Mancala at the end of the game wins!!!
+**Play it live:** https://jonahmallard.github.io/Mancala/
 
-![alt text](https://imgur.com/7Lc1oZZ.png)
+## How to play
 
-<h2>Technologies used: </h2> JavaScript, HTML, CSS
+When it is your turn, click a pocket to "grab" each stone in that pocket and
+then place one into each pocket around the board counter-clockwise. There are
+two larger pockets called "Mancalas" on either side of the game board; these
+are used to store each player's points. Place one stone in the pocket to your
+right every time you are placing stones around the board. You will skip the
+other player's Mancala anytime you make your way around to that side of the
+board. The game ends when one of the players has no more stones on their side
+of the board. The player with the most stones in their Mancala at the end of
+the game wins!
 
-<h3>Next Steps: </h3>None, at this time.
+The **Reset** button starts a new game.
+
+## Run it locally
+
+No install or build step — it's a static page.
+
+```sh
+git clone https://github.com/Jonahmallard/Mancala.git
+cd Mancala
+```
+
+Then open `index.html` in your browser. If you prefer a local server:
+
+```sh
+python3 -m http.server 8000
+```
+
+and open http://localhost:8000.
+
+## Technologies used
+
+JavaScript, HTML, CSS
+
+- `index.html` — the board (six pockets per player plus the two Mancalas)
+- `js/main.js` — game state and stone-sowing rules
+- `css/main.css` — styling
 
 ## Screenshots
 
